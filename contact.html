@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Kasi Eats Bakery</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="products.html">Products</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<h1>Contact Us</h1>
+<p><strong>Address:</strong> 123 Main Road, Soshanguve, Pretoria, 0152</p>
+<p><strong>Phone:</strong> 012 555 0147 | <strong>Email:</strong> info@kasieats.co.za</p>
+<p><strong>Hours:</strong> Mon-Fri 06:00-18:00, Sat 07:00-16:00, Sun 08:00-13:00</p>
+<iframe src="https://www.google.com/maps?q=Soshanguve+Pretoria&output=embed" width="100%" height="300" style="border:0;" title="Kasi Eats Bakery location map"></iframe>
+<h2>Send Us a Message</h2>
+<form id="contactForm" action="mailto:info@kasieats.co.za" method="POST" enctype="text/plain" novalidate>
+<label>Full Name *</label><input type="text" id="contactName" name="name" required minlength="3"><span class="error" id="contactNameError"></span>
+<label>Email *</label><input type="email" id="contactEmail" name="email" required><span class="error" id="contactEmailError"></span>
+<label>Phone</label><input type="tel" id="contactPhone" name="phone" pattern="^(\+27|0)[0-9]{9}$" placeholder="0821234567">
+<label>Type of Message *</label>
+<select id="messageType" name="messageType" required><option value="">-- Select --</option><option value="General Enquiry">General Enquiry</option><option value="Feedback">Feedback</option><option value="Complaint">Complaint</option><option value="Bulk Order">Bulk Order</option></select><span class="error" id="messageTypeError"></span>
+<label>Full Message *</label><textarea id="contactMessage" name="message" required minlength="20" rows="6"></textarea><span class="error" id="contactMessageError"></span>
+<button type="submit">Send Message</button>
+</form>
+<p id="contactStatus"></p>
+</main>
+<footer><p>&copy; 2026 Kasi Eats Bakery</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
