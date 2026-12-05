@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enquiry | Kasi Eats Bakery</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="products.html">Products</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<h1>Order / Enquire</h1>
+<p>Order a custom cake or enquire about bulk orders for schools and churches.</p>
+<form id="enquiryForm" action="https://formspree.io/f/your-id" method="POST" novalidate>
+<label>Full Name *</label><input type="text" id="enquiryName" name="name" required minlength="3" placeholder="e.g. Thabo Mokoena"><span class="error" id="enquiryNameError"></span>
+<label>Email *</label><input type="email" id="enquiryEmail" name="email" required placeholder="thabo@email.com"><span class="error" id="enquiryEmailError"></span>
+<label>Phone *</label><input type="tel" id="enquiryPhone" name="phone" required pattern="^(\+27|0)[0-9]{9}$" placeholder="0821234567"><span class="error" id="enquiryPhoneError"></span>
+<label>What do you want to order? *</label>
+<select id="enquiryType" name="enquiryType" required>
+<option value="">-- Please Select --</option>
+<option value="chocolate">Chocolate Celebration Cake - From R350</option>
+<option value="vanilla">Vanilla Cake - From R320</option>
+<option value="redvelvet">Red Velvet Cake - From R380</option>
+<option value="bulk">Bulk Bread Order (School/Church)</option>
+</select><span class="error" id="enquiryTypeError"></span>
+<label>Collection Date *</label><input type="date" id="enquiryDate" name="date" required>
+<label>Message / Cake Details *</label><textarea id="enquiryMessage" name="message" required minlength="20" rows="5" placeholder="e.g. Chocolate cake for 20 people, Happy Birthday Mama..."></textarea><span class="error" id="enquiryMessageError"></span>
+<button type="submit">Submit Enquiry</button>
+</form>
+<div id="enquiryResponse" class="response-box" style="display:none;"></div>
+<p id="formStatus"></p>
+</main>
+<footer><p>&copy; 2026 Kasi Eats Bakery</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
